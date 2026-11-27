@@ -1,0 +1,8 @@
+transformers>=4.45
+datasets>=2.20
+soundfile
+librosa
+accelerate
+torch
+pandas
+matplotlib
